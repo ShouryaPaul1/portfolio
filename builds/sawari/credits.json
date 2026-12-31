@@ -1,0 +1,242 @@
+[
+ {
+  "file": "scooter.glb",
+  "title": "Rental Scooter",
+  "author": "Polyfork (Lucas Martinic)",
+  "licence": "CC-BY-4.0",
+  "credit_text": "Rental Scooter by Polyfork (https://polyfork.dev/asset/rental-scooter-031ee2), CC BY 4.0",
+  "source_url": "https://polyfork.dev/asset/rental-scooter-031ee2"
+ },
+ {
+  "file": "car_hatchback.glb",
+  "title": "Compact Hatchback",
+  "author": "Polyfork (Lucas Martinic)",
+  "licence": "CC-BY-4.0",
+  "credit_text": "Compact Hatchback by Polyfork (https://polyfork.dev/asset/compact-hatchback-386417), CC BY 4.0",
+  "source_url": "https://polyfork.dev/asset/compact-hatchback-386417"
+ },
+ {
+  "file": "car_sedan.glb",
+  "title": "Saloon Car",
+  "author": "Polyfork (Lucas Martinic)",
+  "licence": "CC-BY-4.0",
+  "credit_text": "Saloon Car by Polyfork (https://polyfork.dev/asset/saloon-car-06e7d9), CC BY 4.0",
+  "source_url": "https://polyfork.dev/asset/saloon-car-06e7d9"
+ },
+ {
+  "file": "car_suv.glb",
+  "title": "Family Crossover SUV",
+  "author": "Polyfork (Lucas Martinic)",
+  "licence": "CC-BY-4.0",
+  "credit_text": "Family Crossover SUV by Polyfork (https://polyfork.dev/asset/family-crossover-suv-42027f), CC BY 4.0",
+  "source_url": "https://polyfork.dev/asset/family-crossover-suv-42027f"
+ },
+ {
+  "file": "car_taxi.glb",
+  "title": "City Taxi",
+  "author": "Polyfork (Lucas Martinic)",
+  "licence": "CC-BY-4.0",
+  "credit_text": "City Taxi by Polyfork (https://polyfork.dev/asset/city-taxi-eefa91), CC BY 4.0",
+  "source_url": "https://polyfork.dev/asset/city-taxi-eefa91"
+ },
+ {
+  "file": "sfx_horn_car_1.ogg",
+  "title": "vehicle/car-horn-1",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_horn_car_2.ogg",
+  "title": "vehicle/car-horn-2",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_horn_car_3.ogg",
+  "title": "vehicle/car-horn-3",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_horn_car_4.ogg",
+  "title": "vehicle/car-horn-4",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_crash_1.ogg",
+  "title": "vehicle/car-crash-1",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_crash_2.ogg",
+  "title": "vehicle/car-crash-2",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_tire_screech.ogg",
+  "title": "vehicle/tire-screech-1",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_siren_police.ogg",
+  "title": "alert/siren-1",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_coin_bag.ogg",
+  "title": "pickup/coin-bag-1",
+  "author": "plinkfx (maximilianfeix)",
+  "licence": "CC0-1.0",
+  "credit_text": "plinkfx (credit optional)",
+  "source_url": "https://github.com/maximilianfeix/plinkfx"
+ },
+ {
+  "file": "sfx_metal_hit_1.ogg",
+  "title": "impactMetal_heavy_000",
+  "author": "Kenney",
+  "licence": "CC0-1.0",
+  "credit_text": "Kenney (credit optional)",
+  "source_url": "https://kenney.nl/assets/impact-sounds"
+ },
+ {
+  "file": "tex/",
+  "title": "Damaged Plaster",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/damaged_plaster"
+ },
+ {
+  "file": "tex/",
+  "title": "Peeling Painted Wall",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/peeling_painted_wall"
+ },
+ {
+  "file": "tex/",
+  "title": "Rough Plaster Broken",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/rough_plaster_broken"
+ },
+ {
+  "file": "tex/",
+  "title": "Blue Plaster Weathered",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/blue_plaster_weathered"
+ },
+ {
+  "file": "tex/",
+  "title": "White Rough Plaster",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/white_rough_plaster"
+ },
+ {
+  "file": "tex/",
+  "title": "Dirty Concrete",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/dirty_concrete"
+ },
+ {
+  "file": "tex/",
+  "title": "Wall Bricks Plaster",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/wall_bricks_plaster"
+ },
+ {
+  "file": "tex/",
+  "title": "Red Brick Plaster Patch 02",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/red_brick_plaster_patch_02"
+ },
+ {
+  "file": "tex/",
+  "title": "Beige Wall 002",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/beige_wall_002"
+ },
+ {
+  "file": "tex/",
+  "title": "Concrete Slab Wall",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/concrete_slab_wall"
+ },
+ {
+  "file": "tex/",
+  "title": "Rubble",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/rubble"
+ },
+ {
+  "file": "tex/",
+  "title": "Pavement 01",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/pavement_01"
+ },
+ {
+  "file": "tex/",
+  "title": "Rectangular Paving",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/rectangular_paving"
+ },
+ {
+  "file": "tex/",
+  "title": "Granular Concrete",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/granular_concrete"
+ },
+ {
+  "file": "tex/",
+  "title": "Gravel Concrete 03",
+  "author": "Poly Haven",
+  "licence": "CC0-1.0",
+  "credit_text": "Poly Haven (credit optional)",
+  "source_url": "https://polyhaven.com/a/gravel_concrete_03"
+ }
+]
