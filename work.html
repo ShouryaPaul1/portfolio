@@ -56,7 +56,8 @@
     .page-hero p { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: 18px; color: var(--text-mid); max-width: 560px; }
 
     /* TABS */
-    .tabs-wrap { border-bottom: 1px solid var(--border); margin-bottom: 56px; overflow-x: auto; }
+    .tabs-wrap { border-bottom: 1px solid var(--border); margin-bottom: 56px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+    .tabs-wrap::-webkit-scrollbar { display: none; }
     .tabs-inner { display: flex; gap: 0; white-space: nowrap; }
     .tab-btn { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 14px; color: var(--text-mid); background: none; border: none; padding: 16px 28px; cursor: pointer; border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s; margin-bottom: -1px; }
     .tab-btn:hover { color: var(--text-dark); }
@@ -99,6 +100,9 @@
     .footer-links a:hover { color: white; }
 
     /* RESPONSIVE */
+    @media (max-width: 1120px) {
+      .tab-btn { padding: 16px 17px; }
+    }
     @media (max-width: 768px) {
       .page-wrap { padding: 0 24px; }
       .nav-inner { padding: 0 24px; }
